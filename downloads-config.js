@@ -28,13 +28,13 @@ window.WARSHA_CONFIG = {
       name: 'Android',
       subtitleAr: 'الهواتف والتابلت · ملف APK مباشر',
       subtitleEn: 'Phones & Tablets · Direct APK',
-      fileName: 'warsha-android.apk',
-      url: 'https://github.com/khaledelsayed33333/warsha-website/releases/download/v1.2.3%2B6/warsha-android.apk',
+      fileName: 'Warsha.Android.1.2.2+6.apk',
+      url: 'https://github.com/khaledelsayed33333/warsha-website/releases/download/v1.2.3%2B6/Warsha.Android.1.2.2%2B6.apk',
       packageId: 'com.example.division_app',
       minOs: 'Android 5.0+ (API 21)',
       arch: 'ARM64 / Universal APK',
-      sizeAr: 'جاهز لوضع APK',
-      sizeEn: 'Drop APK in downloads/',
+      sizeAr: 'APK الإصدار 1.2.2+6',
+      sizeEn: 'Android APK v1.2.2+6',
       status: 'available', // 'available' | 'coming-soon'
       stepsAr: [
         'اضغط على زر تحميل نسخة Android لتنزيل ملف warsha-android.apk.',
@@ -53,22 +53,22 @@ window.WARSHA_CONFIG = {
       name: 'Windows',
       subtitleAr: 'كمبيوتر ولابتوب · W A R S H A.exe',
       subtitleEn: 'Desktop & Laptop · W A R S H A.exe',
-      fileName: 'warsha-windows.zip',
-      url: 'https://github.com/khaledelsayed33333/warsha-website/releases/download/v1.2.3%2B6/warsha-windows.zip',
+      fileName: 'WARSHA-Setup-1.2.2+6.exe',
+      url: 'https://github.com/khaledelsayed33333/warsha-website/releases/download/v1.2.3%2B6/WARSHA-Setup-1.2.2%2B6.exe',
       packageId: 'W A R S H A.exe (Release x64)',
       minOs: 'Windows 10 / 11 (64-bit)',
       arch: 'x64 Desktop Native + Sidebar UI',
-      sizeAr: 'جاهز لوضع حزمة Windows',
-      sizeEn: 'Drop Windows ZIP in downloads/',
+      sizeAr: 'Installer Windows الإصدار 1.2.2+6',
+      sizeEn: 'Windows Installer v1.2.2+6',
       status: 'available',
       stepsAr: [
-        'نزّل ملف warsha-windows.zip وفك الضغط عنه في مجلد ثابت على جهازك.',
-        'تأكد من وجود ملفات الـ DLL ومجلد data بجانب ملف التشغيل.',
+        'نزّل ملف تثبيت WARSHA وافتحه لإتمام التثبيت.',
+        'اتبع خطوات المثبّت واختر إنشاء اختصار على سطح المكتب إن رغبت.',
         'شغّل W A R S H A.exe واستمتع بواجهة سطح المكتب مع القائمة الجانبية السريعة.'
       ],
       stepsEn: [
-        'Download warsha-windows.zip and extract all contents into a permanent folder.',
-        'Keep all DLL files and the data folder alongside the executable.',
+        'Download the WARSHA installer and run it to install the app.',
+        'Follow the installer steps and choose a desktop shortcut if desired.',
         'Launch W A R S H A.exe to use the dedicated Windows desktop sidebar layout.'
       ]
     },
